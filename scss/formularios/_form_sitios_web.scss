@@ -1,0 +1,641 @@
+@use "../variables";
+
+/*******HEADER CLONADO****************/
+/*******HEADER CLONADO****************/
+/*******HEADER CLONADO****************/
+/*******HEADER CLONADO****************/
+
+
+.contenedor{
+    margin-top: 100px;
+    width: 100%;
+    max-width:1440px;
+    background: variables.$colorAzul;
+    padding: 80px 0px;
+
+    .contenedor__title{
+        width: 80%;
+        padding: 5px 0px;
+        text-align: start;
+        margin: auto;
+        .title__sitio{
+            width: 70%;
+            margin: auto;
+            color: variables.$colorVerde;
+            font-size: 38px;
+            text-align: center;
+            line-height: 50px;
+            font-weight: 700;
+        }
+        .descripcion__sitio{
+            width: 85%;
+            margin: 30px auto;
+            color: white;
+            font-size: 20px;
+            text-align: center;
+            font-family: "Poppins", sans-serif;
+            font-weight: 300;
+        }
+    }
+    
+    .contenedor__detalle__section{
+        margin: 50px auto;
+        width: 80%;
+        padding: 10px 0px;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+
+        .contenedor__detalle{
+            width:400px;
+            padding: 5px 10px;
+            .detalle__block{
+                margin: 5px 0px;
+                color: white;
+                font-size: 16px;
+                font-family: "Poppins", sans-serif;
+                font-weight: 300;
+                .fa-circle{
+                    width: 25px;
+                    color: variables.$colorVerde;
+                    font-size: 12px;
+                }
+            }
+            
+        }
+
+        .contenedor__der{
+            width: 60%;
+            height: 480px;
+            animation-delay: 1s;
+            animation-duration:0.8s;
+
+        }
+    }
+
+    .contCentro__textEntrega{
+        margin: 30px auto;
+        width: 60%;
+        padding: 20px;
+        border: 1px solid variables.$colorVerde;
+        color: white;
+        .textEntrega{
+            text-transform: uppercase;
+            text-align: start;
+            color: variables.$colorCelesteOscuro;
+            font-family: "Poppins", sans-serif;
+            font-weight: 300;
+        }
+    }
+
+    .block_DescBotm{
+        width: 60%;
+        padding: 10px 0px;
+        margin: 50px auto;
+        .block_DescBotm_text{
+            font-family: "Poppins", sans-serif;
+            font-weight: 300;
+            color: white;
+        }
+        .btnFormulario{
+            background: variables.$colorAzul;
+            color: white;
+            border: 2px solid variables.$colorVerde;
+            margin-top: 20px;
+            padding: 8px 30px;
+            font-family: "Poppins", sans-serif;
+            font-weight: 300;
+            cursor: pointer;
+            .iconABC{
+                color: variables.$colorVerde;
+                margin-left: 10px;
+                font-size: 20px;
+            }
+        }
+    }
+   
+
+    //FORMULARIO OCULTO
+    .contenedor__centro{
+        margin: 50px auto;
+        width:60%;
+        padding: 20px;
+        display: none;
+        visibility: hidden;
+        .contCentro__title{
+            text-align:start;
+            color: white;
+            font-size: 20px;
+            line-height: 26px;
+        }
+
+        .contCentro__figura-movil{
+            display: none;
+        }
+        
+        .contenedor__form{
+            margin-top: 20px;
+            width: 100%;
+            padding: 5px 0px;
+            display: flex;
+            flex-direction:column;
+            .contenedor__name{
+                margin-bottom: 15px;
+                width: 100%;
+                .formInput{
+                    width: 100%;
+                    border: none;
+                    border-bottom: 2px solid variables.$colorVerde;
+                    outline: none;
+                    padding: 10px;
+                    background: variables.$colorAzulTransparente;
+                    color: white;
+
+                }
+            }
+
+            .contTextarea{
+                margin-top: 20px;
+                padding: 10px;
+                border: none;
+                outline: none;
+                background: transparent;
+                border: 2px solid variables.$colorVerde;
+                color: white;
+                max-width: 100%;
+                min-width: 330px;
+                min-height: 150px;
+                max-height: 300px;
+            }
+
+            .contButon{
+                width: 100%;
+                padding: 4px 0px;
+                border: 2px solid variables.$colorVerde;
+                border-radius: 5px;
+                margin-top: 20px;
+                background:variables.$colorAzul;
+                color: white;
+                transition: 0.5s all;
+            }
+
+            .contButon:hover{
+                background:variables.$colorAzulOscuro;
+                color: white;
+                cursor: pointer;
+            }
+        }
+    }
+
+    
+}
+
+/*******FOOTER CLONADO****************/
+/*******FOOTER CLONADO****************/
+/*******FOOTER CLONADO****************/
+/*******FOOTER CLONADO****************/
+
+@media (min-width:770px)  and (max-width:1024px){
+    .contenedor{
+        margin-top: 80px;
+        width: 100%;
+        padding: 100px 0px;
+        .contenedor__title{
+            width: 90%;
+            padding: 5px 20px;
+            text-align: start;
+            margin: auto;
+            .title__sitio{
+                width: 90%;
+                //color: variables.$colorCelesteOscuro;
+                //font-size: 48px;
+                //line-height: 50px;
+
+
+            }
+            .descripcion__sitio{
+                width: 100%;
+                margin-top: 30px;
+                color: white;
+            }
+        }
+        
+        .contenedor__detalle__section{
+            margin: 50px auto;
+            width: 100%;
+            padding: 5px 20px;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            align-items: center;
+            .contenedor__detalle{
+                margin-top: 30px;
+                width: 60%;
+                padding: 0px;
+
+                .detalle__block{
+                    margin: 5px 0px;
+                    color: white;
+                    font-size: 18px;
+                    
+                    .fa-circle{
+                        width: 25px;
+                        color: variables.$colorVerde;
+                        font-size: 14px;
+                    }
+                }
+                
+            }
+    
+            .contenedor__der{
+                width: 400px;
+                height: 350px;
+
+            }
+        }
+    
+        .contCentro__textEntrega{
+            margin: 50px auto;
+            width: 80%;
+            padding: 20px;
+            border: 1px solid variables.$colorVerde;
+            color: white;
+            
+            .textEntrega{
+                text-transform: uppercase;
+                text-align: start;
+                color: variables.$colorCelesteOscuro;
+            }
+        }
+    
+        .block_DescBotm{
+            width: 80%;
+            padding: 10px 0px;
+            margin: 50px auto;
+            .block_DescBotm_text{
+                font-family: "Poppins", sans-serif;
+                font-weight: 300;
+                color: white;
+            }
+            .btnFormulario{
+                background: variables.$colorAzul;
+                color: white;
+                border: 2px solid variables.$colorVerde;
+                margin-top: 20px;
+                padding: 8px 30px;
+                font-family: "Poppins", sans-serif;
+                font-weight: 300;
+                cursor: pointer;
+                .iconABC{
+                    color: variables.$colorVerde;
+                    margin-left: 10px;
+                    font-size: 20px;
+                }
+            }
+        }
+        
+        .contenedor__centro{
+            margin: 50px auto;
+            width:80%;
+            padding: 20px;
+            
+            .contCentro__title{
+                text-align:start;
+                color: white;
+                font-size: 20px;
+                line-height: 26px;
+            }
+    
+            .contCentro__figura-movil{
+                display: none;
+            }
+            
+            .contenedor__form{
+                margin-top: 20px;
+                width: 100%;
+                padding: 5px 0px;
+                display: flex;
+                flex-direction:column;
+                .contenedor__name{
+                    margin-bottom: 15px;
+                    width: 100%;
+                    .formInput{
+                        width: 100%;
+                        border: none;
+                        border-bottom: 2px solid variables.$colorVerde;
+                        outline: none;
+                        padding: 10px;
+                        background: variables.$colorAzulTransparente;
+                        color: white;
+    
+                    }
+                }
+    
+                .contTextarea{
+                    margin-top: 20px;
+                    padding: 10px;
+                    border: none;
+                    outline: none;
+                    background: transparent;
+                    border: 2px solid variables.$colorVerde;
+                    color: white;
+                    max-width: 100%;
+                    min-width: 100%;
+                    min-height: 150px;
+                    max-height: 300px;
+                }
+    
+                .contButon{
+                    width: 100%;
+                    padding: 4px 0px;
+                    border: 2px solid variables.$colorVerde;
+                    border-radius: 5px;
+                    margin-top: 20px;
+                    background:variables.$colorAzul;
+                    color: white;
+                    transition: 0.5s all;
+                }
+    
+            }
+        }
+    
+        
+    }
+
+}
+
+
+@media (min-width:481px)  and (max-width:769px){
+    .contenedor{
+        margin-top: 80px;
+        width: 100%;
+        padding: 70px 0px;
+        .contenedor__title{
+            width: 100%;
+            padding: 5px 20px;
+            text-align: start;
+            margin: auto;
+            .title__sitio{
+                width: 85%;
+                font-size: 32px;
+                line-height: 34px;
+            }
+            .descripcion__sitio{
+                width: 90%;
+                margin-top: 35px;
+                color: white;
+                font-size: 18px;
+
+            }
+        }
+        
+        .contenedor__detalle__section{
+            margin-top: 50px;
+            width: 85%;
+            margin: auto;
+            padding: 5px 20px;
+            display: flex;
+            flex-direction: column-reverse;
+            justify-content: flex-start;
+            align-items: center;
+
+            .contenedor__detalle{
+                margin-top: 30px;
+                width: 90%;
+                padding: 0px;
+
+                .detalle__block{
+                    margin: 5px 0px;
+                    color: white;
+                    font-size: 18px;
+                    .fa-circle{
+                        width: 25px;
+                        color: variables.$colorVerde;
+                        font-size: 14px;
+                    }
+                }
+                
+            }
+    
+            .contenedor__der{
+                width: 90%;
+                height: auto;
+
+            }
+        }
+    
+        .contCentro__textEntrega{
+            margin: 50px auto;
+            width: 85%;
+            padding: 20px;
+            border: 1px solid variables.$colorVerde;
+            color: white;
+            .textEntrega{
+                text-transform: uppercase;
+                text-align: start;
+                color: variables.$colorCelesteOscuro;
+            }
+        }
+        
+        .block_DescBotm{
+            width: 80%;
+            padding: 10px 0px;
+            margin: 50px auto;
+            .block_DescBotm_text{
+                font-family: "Poppins", sans-serif;
+                font-weight: 300;
+                color: white;
+            }
+            .btnFormulario{
+                background: variables.$colorAzul;
+                color: white;
+                border: 2px solid variables.$colorVerde;
+                margin-top: 20px;
+                padding: 8px 30px;
+                font-family: "Poppins", sans-serif;
+                font-weight: 300;
+                cursor: pointer;
+                .iconABC{
+                    color: variables.$colorVerde;
+                    margin-left: 10px;
+                    font-size: 20px;
+                }
+            }
+        }
+    
+        .contenedor__centro{
+            margin: 50px auto;
+            width:90%;
+            padding: 20px;
+            .contCentro__title{
+                text-align:start;
+                color: white;
+                font-size: 20px;
+                line-height: 26px;
+            }
+    
+            .contCentro__figura-movil{
+                display: none;
+            }
+            
+            .contenedor__form{
+                margin-top: 20px;
+                width: 100%;
+                padding: 5px 0px;
+                display: flex;
+                flex-direction:column;
+                .contenedor__name{
+                    margin-bottom: 15px;
+                    width: 100%;
+                    .formInput{
+                        width: 100%;
+                        border: none;
+                        border-bottom: 2px solid variables.$colorVerde;
+                        outline: none;
+                        padding: 10px;
+                        background: variables.$colorAzulTransparente;
+                        color: white;
+    
+                    }
+                }
+    
+                .contTextarea{
+                    margin-top: 20px;
+                    padding: 10px;
+                    border: none;
+                    outline: none;
+                    background: transparent;
+                    border: 2px solid variables.$colorVerde;
+                    color: white;
+                    max-width: 100%;
+                    min-width: 100%;
+                    min-height: 150px;
+                    max-height: 300px;
+                }
+    
+                .contButon{
+                    width: 100%;
+                    padding: 4px 0px;
+                    border: 2px solid variables.$colorVerde;
+                    border-radius: 5px;
+                    margin-top: 20px;
+                    background:variables.$colorAzul;
+                    color: white;
+                    transition: 0.5s all;
+                }
+    
+            }
+        }
+    
+        
+    }
+
+}
+
+
+
+@media (min-width:320px)  and (max-width:480px){
+    .contenedor{
+        margin-top: 80px;
+        width: 100%;
+        padding: 70px 0px;
+        .contenedor__title{
+            width: 100%;
+            padding: 5px 10px;
+            text-align: start;
+            margin: auto;
+            .title__sitio{
+                width: 100%;
+                font-size: 28px;
+                line-height: 32px;
+            }
+            .descripcion__sitio{
+                width: 100%;
+                margin-top: 32px;
+                color: white;
+                font-size: 18px;
+            }
+        }
+        
+        .contenedor__detalle__section{
+            margin-top: 10px;
+            width: 90%;
+            padding: 5px 20px;
+            display: flex;
+            flex-direction: column-reverse;
+            justify-content: flex-start;
+            align-items: center;
+
+            .contenedor__detalle{
+                margin-top: 30px;
+                width: 100%;
+                padding: 0px;
+                .detalle__block{
+                    margin: 5px 0px;
+                    color: white;
+                    font-size: 16px;
+                    .fa-circle{
+                        width: 25px;
+                        color: variables.$colorVerde;
+                        font-size: 12px;
+                    }
+                }
+                
+            }
+    
+            .contenedor__der{
+                width: 100%;
+                height: auto;
+
+            }
+        }
+    
+        .contCentro__textEntrega{
+            margin: 50px auto;
+            width: 90%;
+            padding: 20px;
+            border: 1px solid variables.$colorVerde;
+            color: white;
+            .textEntrega{
+                text-transform: uppercase;
+                text-align: start;
+                color: variables.$colorCelesteOscuro;
+                font-size: 16px;
+            }
+        }
+    
+
+        .block_DescBotm{
+            width: 90%;
+            padding: 10px 0px;
+            margin: 50px auto;
+            .block_DescBotm_text{
+                font-family: "Poppins", sans-serif;
+                font-weight: 300;
+                color: white;
+            }
+            .btnFormulario{
+                background: variables.$colorAzul;
+                color: white;
+                border: 2px solid variables.$colorVerde;
+                margin-top: 20px;
+                padding: 8px 30px;
+                font-family: "Poppins", sans-serif;
+                font-weight: 300;
+                cursor: pointer;
+                .iconABC{
+                    color: variables.$colorVerde;
+                    margin-left: 10px;
+                    font-size: 20px;
+                }
+            }
+        }
+        
+        
+    }
+
+}
+
+
+

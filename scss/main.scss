@@ -1,0 +1,73 @@
+@use "variables";
+@use "about";
+@use "servicios";
+@use "blog";
+@use "contacto";
+@use "switchAlert";
+@use "mantenimiento";
+
+@use "btnTop";
+@use "_btnWatts";
+
+
+//IMPORT ARTICLES BLOGS//
+@use "../scss/styles_articles/art__bucles";
+
+//IMPORT FORMULARIOS FORMS
+@use "../scss/formularios/form_sitios_web";
+
+
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    font-size: 16px;
+}
+    /*   200    700
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+    */
+
+    /*100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900
+    font-family: "Poppins", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+    */
+
+
+
+a{
+    text-decoration: none;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    scroll-behavior:unset;
+    
+}
+
+body::-webkit-scrollbar{
+    width: 15px;
+    
+}
+body::-webkit-scrollbar-thumb{
+    background: variables.$colorAzulOscuro;;
+    height: 100px;
+}
+body::-webkit-scrollbar-thumb:hover{
+    cursor: pointer;
+}
+
+
+
